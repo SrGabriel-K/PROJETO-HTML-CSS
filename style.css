@@ -2,70 +2,124 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Inter';
+            font-family: sans-serif;
 
         }
 
 
         body {
-            background: url(Homemoculos.jpg)no-repeat center;
+            background: url(imagem23.jpeg)no-repeat center;
             background-size: contain;
-            min-height: 135vh;
+            min-height: 0vh;
             background-color: black;
             background-size: cover;
             color: #fff;
+            
+        }
+        img {
+        width: 270px;
+        padding: 5px;
+        position:relative;
+        left: 0;
+        top: 0;
         }
 
+       .imagem-grande {
+         width: 250px;
+        }
+        
+        
         a {
             text-decoration: none;
         }
 
         .logo {
             font-size: 32px;
-            color: white;
+            color: red;
+            
 
         }
+
+        .menu{
+            display:inline-flex;
+            line-height: 45px;
+            margin-bottom: 10px;
+            gap: 2.0rem;
+            border: none;
+            text-align: center;
+            position: relative;
+            font-weight: 900;
+            
+                   
+        }
+
 
         .menu a {
-            color: #00abf0;
-            background-color: black;
-            margin-left: 45px;
-            font-size: larger;
-            padding: 8px 25px;
-            border-radius: 8px;
-            /* Múltiplas sombras para efeito de borda/profundidade */
-            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-            border-radius: 5px;
-
+            margin-left: 25px;
+            align-items: center;
+            padding: 20px;
+            margin: 1px;
+            width: 90px;
+            background-color: rgb(202, 14, 14);
+            color: rgb(5, 1, 1);
+            border-radius: 60px;
+            font-weight: 800;
+            font-size: 13px;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            box-sizing: border-box;
+            box-shadow: 0 0 0 0px rgb(202, 14, 14);
+            
+        }
+         @keyframes animacao{
+               0% {
+               transform: scale(1);
+               opacity: 1;
+                }
+                50% {
+                    transform: scale(1.1);
+                    opacity: 0.7;
+                }
+                100% {
+                    transform: scale(1);
+                    opacity: 1;
+                }
+         }
+        
+        .menu a:hover{
+            animation-name: animacao;
+            animation-duration: 1s;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count:infinite;
+            animation-direction:inherit;
         }
 
-        .menu a:hover {
-            background-color: #007eb6;
+        
 
-
-        }
 
         .header {
             position: 0;
             top: 0;
             width: 100%;
-            padding: 30px 100px;
+            padding: 10px 110px;
             display: flex;
             justify-content: space-between;
             align-items: center;
+            
+            
+            
         }
 
         .home {
             display: flex;
             align-items: center;
-            height: 100vh;
+            height: 110vh;
             padding: 0 100px;
         }
 
         .content {
             max-width: 600px;
             padding: 1px;
-
+            height: 95vh;
         }
 
         .content h1 {
@@ -74,31 +128,82 @@
         }
 
         .content h2 {
-            font-size: 25px;
-            color: #00abf0;
+            font-size: 75px;
+            color: red;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
         }
 
         .content p {
-            font-size: 20px;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 21px;
             margin: 20px 0 40px;
-            color: #ccc;
+            color:aliceblue;
+            
         }
 
-        .btn-box {
-            display: flex;
-            margin-bottom: 40px;
-            gap: 20px;
+        .content b{
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 21px;
+            margin: 40px 0 40px;
+            color:aliceblue;
+            position:relative;
+        }
+        
+
+        .button {
+            display:flex;
+            margin-bottom: 100px;
+            gap: 4rem;
+            padding: 20px;
+            border: none;
+            position: relative;
+            font-weight: 900;
+            outline: none;
+            
+            
         }
 
-        .btn-box a {
-            padding: 10px 25px;
-            background-color: #00abf0;
+        .button a {
+            padding: 20px;
+            margin: 0;
+            width: 50%;
+            background-color: rgb(255, 0, 0);
             color: black;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: 500;
+            border-radius: 15px;
+            font-weight: 900;
+            font-size: 1.4rem;
+            font-family: Verdana;
+            margin: 0 auto;
+            text-align: center;
+            
+            
+            
+            
+       
         }
 
-        .btn-box a:hover {
-            background-color: #007eb6;
+        @keyframes animacao {
+               0% {
+               transform: scale(1);
+               opacity: 1;
+                }
+                50% {
+                    transform: scale(1.1);
+                    opacity: 0.7;
+                }
+                100% {
+                    transform: scale(1);
+                    opacity: 1;
+                }
+}
+        
+
+        .button a:hover{
+            animation-name: animacao;
+            animation-duration: 1s;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count:infinite;
+            animation-direction:inherit;
         }
+      
+        
